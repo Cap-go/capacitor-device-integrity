@@ -18,7 +18,7 @@ import java.util.concurrent.ConcurrentHashMap;
 @CapacitorPlugin(name = "DeviceIntegrity")
 public class DeviceIntegrityPlugin extends Plugin {
 
-    private final String pluginVersion = "9.0.0";
+    private final String pluginVersion = "9.1.0";
 
     private static final String CONFIG_CLOUD_PROJECT_NUMBER = "cloudProjectNumber";
     private static final String DEFAULT_ANDROID_KEY_ID = "android-standard-integrity";

@@ -35,6 +35,9 @@ var capacitorDeviceIntegrity = (function (exports, core) {
         async getDeviceCheckToken() {
             throw new Error(WEB_ERROR_MESSAGE);
         }
+        async getPluginVersion() {
+            return { version: 'web' };
+        }
     }
 
     var web = /*#__PURE__*/Object.freeze({

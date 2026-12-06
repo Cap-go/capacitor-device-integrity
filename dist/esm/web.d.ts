@@ -7,4 +7,7 @@ export declare class DeviceIntegrityWeb extends WebPlugin implements DeviceInteg
     createAttestation(_options: CreateAttestationOptions): Promise<AttestationTokenResult>;
     createAssertion(_options: CreateAssertionOptions): Promise<AttestationTokenResult>;
     getDeviceCheckToken(): Promise<DeviceCheckTokenResult>;
+    getPluginVersion(): Promise<{
+        version: string;
+    }>;
 }

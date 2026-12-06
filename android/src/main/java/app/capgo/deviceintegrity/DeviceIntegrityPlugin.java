@@ -18,6 +18,8 @@ import java.util.concurrent.ConcurrentHashMap;
 @CapacitorPlugin(name = "DeviceIntegrity")
 public class DeviceIntegrityPlugin extends Plugin {
 
+    private final String pluginVersion = "9.0.0";
+
     private static final String CONFIG_CLOUD_PROJECT_NUMBER = "cloudProjectNumber";
     private static final String DEFAULT_ANDROID_KEY_ID = "android-standard-integrity";
     private static final String FORMAT_PLAY_INTEGRITY = "google-play-integrity-standard";
@@ -256,5 +258,16 @@ public class DeviceIntegrityPlugin extends Plugin {
     @FunctionalInterface
     private interface ProviderReadyCallback {
         void onReady(StandardIntegrityManager.StandardIntegrityTokenProvider provider);
+    }
+
+    @PluginMethod
+    public void getPluginVersion(final PluginCall call) {
+        try {
+            final JSObject ret = new JSObject();
+            ret.put("version", this.pluginVersion);
+            call.resolve(ret);
+        } catch (final Exception e) {
+            call.reject("Could not get plugin version", e);
+        }
     }
 }

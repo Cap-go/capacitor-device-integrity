@@ -177,6 +177,7 @@ Store the platform-specific evidence with the user record only after server-side
 * [`createAttestation(...)`](#createattestation)
 * [`createAssertion(...)`](#createassertion)
 * [`getDeviceCheckToken()`](#getdevicechecktoken)
+* [`getPluginVersion()`](#getpluginversion)
 * [Interfaces](#interfaces)
 * [Type Aliases](#type-aliases)
 
@@ -283,6 +284,21 @@ getDeviceCheckToken() => Promise<DeviceCheckTokenResult>
 Creates an iOS DeviceCheck token for server-side fraud-state lookups.
 
 **Returns:** <code>Promise&lt;<a href="#devicechecktokenresult">DeviceCheckTokenResult</a>&gt;</code>
+
+--------------------
+
+
+### getPluginVersion()
+
+```typescript
+getPluginVersion() => Promise<{ version: string; }>
+```
+
+Get the native Capacitor plugin version.
+
+**Returns:** <code>Promise&lt;{ version: string; }&gt;</code>
+
+**Since:** 9.0.0
 
 --------------------
 

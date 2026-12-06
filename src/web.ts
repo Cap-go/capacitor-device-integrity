@@ -53,4 +53,8 @@ export class DeviceIntegrityWeb extends WebPlugin implements DeviceIntegrityPlug
   async getDeviceCheckToken(): Promise<DeviceCheckTokenResult> {
     throw new Error(WEB_ERROR_MESSAGE);
   }
+
+  async getPluginVersion(): Promise<{ version: string }> {
+    return { version: 'web' };
+  }
 }

@@ -12,8 +12,11 @@ public class DeviceIntegrityPlugin: CAPPlugin, CAPBridgedPlugin {
         CAPPluginMethod(name: "prepareAttestation", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "createAttestation", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "createAssertion", returnType: CAPPluginReturnPromise),
-        CAPPluginMethod(name: "getDeviceCheckToken", returnType: CAPPluginReturnPromise)
+        CAPPluginMethod(name: "getDeviceCheckToken", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "getPluginVersion", returnType: CAPPluginReturnPromise)
     ]
+
+    private let pluginVersion: String = "9.0.0"
 
     private let implementation = DeviceIntegrity()
     private let appAttestFormat = "apple-app-attest"
@@ -204,5 +207,9 @@ public class DeviceIntegrityPlugin: CAPPlugin, CAPBridgedPlugin {
         DispatchQueue.main.async {
             call.reject(message, nil, error)
         }
+    }
+
+    @objc func getPluginVersion(_ call: CAPPluginCall) {
+        call.resolve(["version": self.pluginVersion])
     }
 }

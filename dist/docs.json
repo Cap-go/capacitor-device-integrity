@@ -104,25 +104,6 @@
           "DeviceCheckTokenResult"
         ],
         "slug": "getdevicechecktoken"
-      },
-      {
-        "name": "getPluginVersion",
-        "signature": "() => Promise<{ version: string; }>",
-        "parameters": [],
-        "returns": "Promise<{ version: string; }>",
-        "tags": [
-          {
-            "name": "returns",
-            "text": "Promise that resolves with the plugin version"
-          },
-          {
-            "name": "since",
-            "text": "9.1.0"
-          }
-        ],
-        "docs": "Get the native Capacitor plugin version.\n\nOn web, resolves with `{ version: 'web' }`.",
-        "complexTypes": [],
-        "slug": "getpluginversion"
       }
     ],
     "properties": []

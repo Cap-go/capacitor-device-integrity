@@ -33,8 +33,5 @@ export class DeviceIntegrityWeb extends WebPlugin {
     async getDeviceCheckToken() {
         throw new Error(WEB_ERROR_MESSAGE);
     }
-    async getPluginVersion() {
-        return { version: 'web' };
-    }
 }
 //# sourceMappingURL=web.js.map

@@ -1,0 +1,21 @@
+{
+  "selfRepo": "Cap-go/capacitor-device-integrity",
+  "selfPlugin": "@capgo/capacitor-device-integrity",
+  "peers": [
+    {
+      "peerRepo": "Cap-go/capacitor-app-attest",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/capacitor-app-attest",
+      "role": "subset",
+      "sharedScope": [
+        "iOS App Attest & DeviceCheck token generation",
+        "Android Play Integrity Standard API & Widevine DRM fingerprint"
+      ],
+      "outOfScope": [
+        "Keychain key-ID persistence helpers (storeKeyId/getStoredKeyId/clearStoredKeyId) and legacy method aliases"
+      ],
+      "lastReviewedPeerSha": "6984906168ccd59c36b2cb4fc632fc85420997c8",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    }
+  ]
+}

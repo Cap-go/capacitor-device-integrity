@@ -169,6 +169,23 @@ Store the platform-specific evidence with the user record only after server-side
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Need more features? Full-suite Capgo plugins
+
+This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
+
+- [`@capgo/capacitor-app-attest`](https://github.com/Cap-go/capacitor-app-attest) ([docs](https://capgo.app/docs/plugins/app-attest/)) — Need more than iOS App Attest & DeviceCheck + Android Play Integrity Standard API & Widevine DRM fingerprint (`getCapabilities`, `getWidevineFingerprint`, `createAttestation`, `createAssertion`, `getDeviceCheckToken`)? `@capgo/capacitor-app-attest` includes this plus Built-in App Attest key-ID storage helpers (`storeKeyId`/`getStoredKeyId`/`clearStoredKeyId`), `isSupported()`, and legacy key/attest/assertion compatibility aliases.
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-is-root`](https://github.com/Cap-go/capacitor-is-root) ([docs](https://capgo.app/docs/plugins/is-root/)) — Combine server-verified Play Integrity/App Attest/Widevine signals (`capacitor-device-integrity`) with client-side root/jailbreak & emulator checks (`capacitor-is-root`).
+- [`@capgo/capacitor-mock-location-detector`](https://github.com/Cap-go/capacitor-mock-location-detector) ([docs](https://capgo.app/docs/plugins/mock-location-detector/)) — Pair device integrity attestation (`capacitor-device-integrity`) with GPS spoofing detection (`capacitor-mock-location-detector`).
+- [`@capgo/capacitor-firebase`](https://github.com/Cap-go/capacitor-firebase) ([docs](https://capgo.app/docs/plugins/firebase-app/)) — Direct Play Integrity, Widevine, App Attest & DeviceCheck fraud signals without Firebase App Check. Use when collecting device integrity signals without Firebase.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`getCapabilities()`](#getcapabilities)

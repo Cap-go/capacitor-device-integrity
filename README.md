@@ -167,8 +167,6 @@ Store the platform-specific evidence with the user record only after server-side
 - iOS App Attest: verify the attestation object/assertion against Apple's App Attest rules, app identity, nonce, public key, and counter.
 - iOS DeviceCheck: send the token to Apple's DeviceCheck server API and maintain fraud bits on your backend.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -185,6 +183,8 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 - [`@capgo/capacitor-firebase`](https://github.com/Cap-go/capacitor-firebase) ([docs](https://capgo.app/docs/plugins/firebase-app/)) — Direct Play Integrity, Widevine, App Attest & DeviceCheck fraud signals without Firebase App Check. Use when collecting device integrity signals without Firebase.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 

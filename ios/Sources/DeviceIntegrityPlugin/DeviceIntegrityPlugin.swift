@@ -16,7 +16,7 @@ public class DeviceIntegrityPlugin: CAPPlugin, CAPBridgedPlugin {
         CAPPluginMethod(name: "getPluginVersion", returnType: CAPPluginReturnPromise)
     ]
 
-    private let pluginVersion: String = "9.1.1"
+    private let pluginVersion: String = "9.1.2"
 
     private let implementation = DeviceIntegrity()
     private let appAttestFormat = "apple-app-attest"
